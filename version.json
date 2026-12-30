@@ -1,7 +1,7 @@
 {
-  "version": "2.1.20",
-  "android_url": "https://github.com/eden36/incloudnote-releases/releases/download/v2.1.20/incloudnote-android-v2.1.20.apk",
-  "windows_url": "https://github.com/eden36/incloudnote-releases/releases/download/v2.1.20/incloudnote-windows-v2.1.20-setup.exe",
+  "version": "2.1.21",
+  "android_url": "https://github.com/eden36/incloudnote-releases/releases/download/v2.1.21/incloudnote-android-v2.1.21.apk",
+  "windows_url": "https://github.com/eden36/incloudnote-releases/releases/download/v2.1.21/incloudnote-windows-v2.1.21-setup.exe",
   "changelog": "",
-  "released_at": "2026-12-29"
+  "released_at": "2026-12-30"
 }
